@@ -1,0 +1,9 @@
+These are placeholder files for team member images.
+In a production environment, replace with actual profile photos.
+
+Images should be named:
+- partner1.jpg
+- partner2.jpg
+- partner3.jpg
+
+Size recommendation: 300x400 pixels (portrait orientation)
